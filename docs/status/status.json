@@ -1,17 +1,11 @@
 {
-  "updated_at": "2026-12-05T01:22:30Z",
+  "updated_at": "2026-12-05T09:27:42Z",
   "endpoint": "https://12mse3zde5.execute-api.ap-south-1.amazonaws.com/Prod/analytics",
   "region": "ap-south-1",
   "status": "DOWN",
   "http_code": 0,
-  "latency_ms": 112,
+  "latency_ms": 96,
   "history": [
-    {
-      "t": "2026-10-17T04:21:40Z",
-      "code": 0,
-      "lat": 188,
-      "s": "DOWN"
-    },
     {
       "t": "2026-10-17T08:42:16Z",
       "code": 0,
@@ -1204,6 +1198,12 @@
       "t": "2026-12-05T01:22:30Z",
       "code": 0,
       "lat": 112,
+      "s": "DOWN"
+    },
+    {
+      "t": "2026-12-05T09:27:42Z",
+      "code": 0,
+      "lat": 96,
       "s": "DOWN"
     }
   ]
